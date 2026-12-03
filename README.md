@@ -1,6 +1,6 @@
 # Christmas Tree v18.0 🎄
 
-一棵可以“转”、可以“用手势放大”、还能挂照片的粒子圣诞树。纯 Canvas 2D 手写，没有构建步骤，一个 `index.html` 打开就能看。
+一棵可以“转”、可以“用手势放大”、还能挂照片的粒子圣诞树。纯 Canvas 2D 手写，照片全部内嵌，**只有一个 `index.html`**（约 400 KB），拷走就能用。
 
 **在线预览**：https://ahhh105.github.io/christmas-tree-v17.6/
 
@@ -54,7 +54,7 @@ python3 -m http.server 8000     # 摄像头需要 https 或 localhost
 | `N_LAMP` / `N_GARLAND` | 彩灯 / 灯串数量 |
 | `BASE_R` / `TREE_TOP` | 树的胖瘦与高度 |
 | `LEAF_COLORS` / `LAMP_COLORS` | 树叶色阶 / 彩灯颜色 |
-| `photos` | 相册初始照片列表 |
+| `photos` | 相册初始照片（已内嵌为 data URI，换图可直接替换 `src`） |
 | `MAX_ORNAMENTS` | 树上最多挂几张照片 |
 
 底部文案改 HTML 里的 `.caption`；手势灵敏度可调 `analyzeHand` 里的阈值和 `0.86 / pinch` 那行映射。
