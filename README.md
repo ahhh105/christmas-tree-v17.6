@@ -2,7 +2,9 @@
 
 一棵可以“转”的粒子圣诞树。纯 Canvas 2D 手写，没有任何依赖、没有任何构建步骤，一个 `index.html` 打开就能看。
 
-**在线预览**：https://github.com/（部署后替换为 Pages 地址）
+**在线预览**：https://ahhh105.github.io/christmas-tree-v17.6/
+
+![预览](preview.png)
 
 ## 效果
 
@@ -17,7 +19,7 @@
 
 ```bash
 git clone <this repo>
-cd christmas-tree
+cd christmas-tree-v17.6
 open index.html      # macOS
 # 或直接双击 index.html
 ```
